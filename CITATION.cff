@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this synthetic dataset or its Excel case studies, please cite it as below."
+type: dataset
+title: "Synthetic ESG Logistics Dataset"
+abstract: "A literature-calibrated synthetic road-logistics dataset with Excel case studies for data cleaning, descriptive analysis, regression, forecasting, and ESG transport-mode allocation."
+authors:
+  - family-names: "LI"
+    given-names: "Zhehao"
+version: "1.0.0"
+date-released: 2026-07-27
+license: "CC-BY-4.0"
+repository-code: "https://github.com/DIO-2780/synthetic-esg-logistics-dataset"
+url: "https://github.com/DIO-2780/synthetic-esg-logistics-dataset"
+keywords:
+  - "synthetic data"
+  - "ESG"
+  - "logistics"
+  - "business analytics"
+  - "Excel"

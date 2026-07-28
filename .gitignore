@@ -1,0 +1,4 @@
+__pycache__/
+generated/
+*.xlsx.inspect.ndjson
+.DS_Store
